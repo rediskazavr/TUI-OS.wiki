@@ -1,1 +1,1 @@
-There is nothing on this page yet =(
+На этой странице пока что ничего нет =(
